@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css" />
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <title>Q3 SW 2</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;  
+      align-items: center;       
+      min-height: 100vh;         
+      background-color: #dbdee2;
+      font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+      margin: 0;               
+      padding: 60px;
+    }
+    
+    h1 {
+      text-align: center;
+      color: #46b176;
+      border-bottom: 3px solid #000000;
+      padding-bottom: 10px;
+    }
+
+     button {
+    padding: 10px 20px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(90deg, #30521f, #d1ffe9);
+    cursor: pointer;
+  }
+</style>
+
+  </style>
+</head>
+
+<body>
+  <div class="card p-4 w-50">
+    <h1>2026 INTRAMURALS</h1>
+
+<!--RADIO FOR DOING ONLINE REGISTRATION-->
+<h4>Have you done the online registration?</h4>
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="registered" name="registration" value="registered" />
+            <label class="form-check-label" for="registered">Yes</label>
+    </div>
+
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="notregistered" name="registration" value="notregistered" />
+            <label class="form-check-label" for="notregistered">No</label>
+    </div>
+    
+<br>
+
+<!--RADIO FOR GETTING MEDICAL CLEARANCE-->
+<h4>Did you get your medical clearance from the clinic?</h4>
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="registered2" name="registration2" value="registered2" />
+            <label class="form-check-label" for="registered2">Yes</label>
+    </div>
+
+    <div class="form-check form-check-inline">
+        <input class="form-check-input" type="radio" id="notregistered2" name="registration2" value="notregistered2" />
+            <label class="form-check-label" for="notregistered2">No</label>
+    </div>
+
+<br>
+
+<h4>What's your Grade and Section?</h4>
+<!--DROPDOWN FOR GRADE LEVEL-->
+<select id="level">
+    <option value="seven">7</option>
+    <option value="eight">8</option>
+    <option value="nine">9</option>
+    <option value="ten">10</option>
+</select>
+
+
+<!--DROPDOWN FOR SECTION-->
+<select id="section">
+    <option value="eme">Emerald</option>
+    <option value="ruby">Ruby</option>
+    <option value="sapp">Sapphire</option>
+    <option value="topaz">Topaz</option>
+    <option value="jade">Jade</option>
+</select>
+
+<br><br>
+
+<!--BUTTON TO GENERATE TEXT-->
+<button py-click="generate_message">Submit</button>
+<div id="output" class="output"></div>
+
+<!--CONNECT TO MAIN.PY-->
+<py-config>
+      [[fetch]]
+      files = ["main.py"]
+</py-config>
+    
+<py-script src="main.py"></py-script>
+
+</div>
+</body>
+</html>
